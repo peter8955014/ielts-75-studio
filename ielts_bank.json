@@ -5,526 +5,6 @@
   "speaking": [],
   "quizPool": [
     {
-      "id": "news_q_endangered_2026-12-20",
-      "tag": "每日國際新聞/科普語境 (2026-12-20)",
-      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"An ________ Australian frog has been hiding a remarkable optical secret: color-shifting skin that shimmers between blue and green. The discovery may explain how frogs use sophisticated tricks of light to enhance their defenses against predators.\"",
-      "options": [
-        "endangered",
-        "intermediate",
-        "translucent",
-        "regrets"
-      ],
-      "answer": "endangered",
-      "explanation": "原句出自國際新聞/科普報導，正確單字為「endangered」。"
-    },
-    {
-      "id": "news_q_intensify_2026-12-20",
-      "tag": "每日國際新聞/科普語境 (2026-12-20)",
-      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"Warming Arctic waters could ________ competition for food between seals and narwhals as the marine ecosystem undergoes dramatic changes. Narwhals may be particularly vulnerable because their highly specialized diet could make it harder for them to adapt.\"",
-      "options": [
-        "manufacture",
-        "intensify",
-        "valerie",
-        "carving"
-      ],
-      "answer": "intensify",
-      "explanation": "原句出自國際新聞/科普報導，正確單字為「intensify」。"
-    },
-    {
-      "id": "dict_q_applied",
-      "tag": "字典真實例句自動出題 · IELTS 7.5+ Academic",
-      "question": "請根據語境選出最適合填入空格的 Band 7.5+ 詞彙：\n\"I recently ________ to the tavern for a job as a bartender.\"",
-      "options": [
-        "dropout",
-        "groceries",
-        "driveway",
-        "applied"
-      ],
-      "answer": "applied",
-      "explanation": "正確答案為「applied」(a. 应用的；[机] 应用的; 应用, 申请)。\n英英釋義：To submit oneself as a candidate (with the adposition \"to\" designating the recipient of the submission, and the adposition \"for\" designating the position)."
-    },
-    {
-      "id": "dict_q_migrate",
-      "tag": "字典真實例句自動出題 · IELTS 7.5+ Academic",
-      "question": "請根據語境選出最適合填入空格的 Band 7.5+ 詞彙：\n\"Twice a year the Minnesotans ________ from their state to the Gulf of Mexico.\"",
-      "options": [
-        "tangible",
-        "patricia",
-        "vanished",
-        "migrate"
-      ],
-      "answer": "migrate",
-      "explanation": "正確答案為「migrate」(vi. 移动, 移往, 随季节而移居；[计] 迁移程序)。\n英英釋義：To relocate periodically from one region to another, usually according to the seasons."
-    },
-    {
-      "id": "dict_q_scattered",
-      "tag": "字典真實例句自動出題 · TV Drama High-Freq (美劇口語)",
-      "question": "請根據語境選出最適合填入空格的 Band 7.5+ 詞彙：\n\"Her ashes were ________ at the top of a waterfall.\"",
-      "options": [
-        "rampant",
-        "scattered",
-        "analogy",
-        "relinquish"
-      ],
-      "answer": "scattered",
-      "explanation": "正確答案為「scattered」(a. 分散的, 散乱的；[计] 分散的)。\n英英釋義：To distribute loosely as by sprinkling."
-    },
-    {
-      "id": "dict_q_emotionally",
-      "tag": "字典真實例句自動出題 · TV Drama High-Freq (美劇口語)",
-      "question": "請根據語境選出最適合填入空格的 Band 7.5+ 詞彙：\n\"Physically, it was easy, but ________ it was the hardest thing I've ever done.\"",
-      "options": [
-        "negligence",
-        "emotionally",
-        "approached",
-        "occurrence"
-      ],
-      "answer": "emotionally",
-      "explanation": "正確答案為「emotionally」(adv. 在情绪上)。\n英英釋義：Regarding emotions."
-    },
-    {
-      "id": "dict_q_eliminated",
-      "tag": "字典真實例句自動出題 · TV Drama High-Freq (美劇口語)",
-      "question": "請根據語境選出最適合填入空格的 Band 7.5+ 詞彙：\n\"a ruthless mobster who ________ his enemies\"",
-      "options": [
-        "disgust",
-        "crumble",
-        "visualize",
-        "eliminated"
-      ],
-      "answer": "eliminated",
-      "explanation": "正確答案為「eliminated」(v. 排除( eliminate的过去式和过去分词 ); 消除; 除掉; <口>干掉)。\n英英釋義：To kill (a person or animal)."
-    },
-    {
-      "id": "dict_q_inclination",
-      "tag": "字典真實例句自動出題 · IELTS 7.5+ Academic",
-      "question": "請根據語境選出最適合填入空格的 Band 7.5+ 詞彙：\n\"The ________ of his head increased and he awoke with a start.\"",
-      "options": [
-        "inclination",
-        "dwindle",
-        "intellect",
-        "unravel"
-      ],
-      "answer": "inclination",
-      "explanation": "正確答案為「inclination」(n. 倾向, 趋向, 倾斜度, 点头；[化] 倾角)。\n英英釋義：A physical tilt or bend."
-    },
-    {
-      "id": "dict_q_reimburse",
-      "tag": "字典真實例句自動出題 · IELTS 7.5+ Academic",
-      "question": "請根據語境選出最適合填入空格的 Band 7.5+ 詞彙：\n\"The company will ________ you for your expenses for the business trip.\"",
-      "options": [
-        "glimpse",
-        "frederick",
-        "congestion",
-        "reimburse"
-      ],
-      "answer": "reimburse",
-      "explanation": "正確答案為「reimburse」(vt. 付还, 偿还, 赔偿；[经] 偿付, 赔还, 付还; 偿还)。\n英英釋義：To compensate with payment; especially, to repay money spent on one's behalf."
-    },
-    {
-      "id": "dict_q_bracket",
-      "tag": "字典真實例句自動出題 · IELTS 7.5+ Academic",
-      "question": "請根據語境選出最適合填入空格的 Band 7.5+ 詞彙：\n\"I tried to hit the bullseye by first bracketing it with two shots and then splitting the difference with my third, but I missed.\"",
-      "options": [
-        "intimidate",
-        "switched",
-        "bracket",
-        "treasures"
-      ],
-      "answer": "bracket",
-      "explanation": "正確答案為「bracket」(n. 支架, 括弧, 托架；vt. 装托架, 括入括弧；[计] 方括号; 括号)。\n英英釋義：To bound on both sides, to surround, as enclosing with brackets."
-    },
-    {
-      "id": "dict_q_accumulate",
-      "tag": "字典真實例句自動出題 · IELTS 7.5+ Academic",
-      "question": "請根據語境選出最適合填入空格的 Band 7.5+ 詞彙：\n\"He wishes to ________ a sum of money.\"",
-      "options": [
-        "accumulate",
-        "negligence",
-        "articulate",
-        "performed"
-      ],
-      "answer": "accumulate",
-      "explanation": "正確答案為「accumulate」(v. 积聚, 堆积)。\n英英釋義：To heap up in a mass; to pile up; to collect or bring together (either literally or figuratively)"
-    },
-    {
-      "id": "dict_q_frighten",
-      "tag": "字典真實例句自動出題 · TV Drama High-Freq (美劇口語)",
-      "question": "請根據語境選出最適合填入空格的 Band 7.5+ 詞彙：\n\"Avery puts a sheet over her head, pretending to be a ghost to ________ Emily.\"",
-      "options": [
-        "frighten",
-        "erosion",
-        "experts",
-        "repairs"
-      ],
-      "answer": "frighten",
-      "explanation": "正確答案為「frighten」(vt. 使惊吓；vi. 惊恐)。\n英英釋義：To cause to feel fear; to scare; to cause to feel alarm or fright."
-    },
-    {
-      "id": "dict_q_proliferate",
-      "tag": "字典真實例句自動出題 · IELTS 7.5+ Academic",
-      "question": "請根據語境選出最適合填入空格的 Band 7.5+ 詞彙：\n\"The flowers proliferated rapidly all spring.\"",
-      "options": [
-        "proliferate",
-        "compress",
-        "duchess",
-        "miranda"
-      ],
-      "answer": "proliferate",
-      "explanation": "正確答案為「proliferate」(激增、迅速擴散)。\n英英釋義：To increase in number or spread rapidly; to multiply."
-    },
-    {
-      "id": "news_q_powerful_2026-12-21",
-      "tag": "每日國際新聞/科普語境 (2026-12-21)",
-      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"Rain, snow, and ________ winds are on the horizon for the US this week as millions travel for Christmas.\"",
-      "options": [
-        "experts",
-        "screwing",
-        "powerful",
-        "instincts"
-      ],
-      "answer": "powerful",
-      "explanation": "原句出自國際新聞/科普報導，正確單字為「powerful」。"
-    },
-    {
-      "id": "news_q_presenter_2026-12-21",
-      "tag": "每日國際新聞/科普語境 (2026-12-21)",
-      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"BBC's weather ________ Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.\"",
-      "options": [
-        "pointless",
-        "remnant",
-        "presenter",
-        "officials"
-      ],
-      "answer": "presenter",
-      "explanation": "原句出自國際新聞/科普報導，正確單字為「presenter」。"
-    },
-    {
-      "id": "news_q_reflects_2026-12-21",
-      "tag": "每日國際新聞/科普語境 (2026-12-21)",
-      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"BBC's Victoria Gill ________ on the science behind how birdsong can provide human comfort.\"",
-      "options": [
-        "reflects",
-        "breakthrough",
-        "confidential",
-        "howling"
-      ],
-      "answer": "reflects",
-      "explanation": "原句出自國際新聞/科普報導，正確單字為「reflects」。"
-    },
-    {
-      "id": "news_q_exacerbated_2026-12-21",
-      "tag": "每日國際新聞/科普語境 (2026-12-21)",
-      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"Excessive rain ________ by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.\"",
-      "options": [
-        "casualties",
-        "erosion",
-        "refuses",
-        "exacerbated"
-      ],
-      "answer": "exacerbated",
-      "explanation": "原句出自國際新聞/科普報導，正確單字為「exacerbated」。"
-    },
-    {
-      "id": "news_q_agencies_2026-12-21",
-      "tag": "每日國際新聞/科普語境 (2026-12-21)",
-      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"Weather ________ have warned that more rainfall is expected in the country in the coming days.\"",
-      "options": [
-        "exclaim",
-        "respectable",
-        "agencies",
-        "believing"
-      ],
-      "answer": "agencies",
-      "explanation": "原句出自國際新聞/科普報導，正確單字為「agencies」。"
-    },
-    {
-      "id": "news_q_ministers_2026-12-21",
-      "tag": "每日國際新聞/科普語境 (2026-12-21)",
-      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"Welsh ________ say enforcement will be limited until the rest of the UK introduces bans in 2027.\"",
-      "options": [
-        "ministers",
-        "swallowed",
-        "migrate",
-        "interrupted"
-      ],
-      "answer": "ministers",
-      "explanation": "原句出自國際新聞/科普報導，正確單字為「ministers」。"
-    },
-    {
-      "id": "news_q_selected_2026-12-21",
-      "tag": "每日國際新聞/科普語境 (2026-12-21)",
-      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are ________ from among 119 countries by a UN fund.\"",
-      "options": [
-        "subtitle",
-        "selected",
-        "texting",
-        "priests"
-      ],
-      "answer": "selected",
-      "explanation": "原句出自國際新聞/科普報導，正確單字為「selected」。"
-    },
-    {
-      "id": "news_q_supporters_2026-12-21",
-      "tag": "每日國際新聞/科普語境 (2026-12-21)",
-      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"The protest by the armed group's ________ comes amid the worst confrontation with the Lebanese state in almost two decades.\"",
-      "options": [
-        "supporters",
-        "unravel",
-        "obscure",
-        "motherfucking"
-      ],
-      "answer": "supporters",
-      "explanation": "原句出自國際新聞/科普報導，正確單字為「supporters」。"
-    },
-    {
-      "id": "news_q_suspended_2026-12-21",
-      "tag": "每日國際新聞/科普語境 (2026-12-21)",
-      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"Services across the bridge have been ________ as officials inspect the structure for damage.\"",
-      "options": [
-        "devastating",
-        "precipitate",
-        "contingency",
-        "suspended"
-      ],
-      "answer": "suspended",
-      "explanation": "原句出自國際新聞/科普報導，正確單字為「suspended」。"
-    },
-    {
-      "id": "news_q_following_2026-12-21",
-      "tag": "每日國際新聞/科普語境 (2026-12-21)",
-      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"Thousands took to the streets in Tel Aviv ________ calls from the former prime minister Benjamin Netanyahu.\"",
-      "options": [
-        "dropout",
-        "facebook",
-        "following",
-        "superhero"
-      ],
-      "answer": "following",
-      "explanation": "原句出自國際新聞/科普報導，正確單字為「following」。"
-    },
-    {
-      "id": "news_q_explosion_2026-12-21",
-      "tag": "每日國際新聞/科普語境 (2026-12-21)",
-      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"Serbia says it is not ruling out any cause for the ________ that killed 16 people, while it is alleged that US officials blame Russian spies.\"",
-      "options": [
-        "bracket",
-        "explosion",
-        "accumulate",
-        "humidity"
-      ],
-      "answer": "explosion",
-      "explanation": "原句出自國際新聞/科普報導，正確單字為「explosion」。"
-    },
-    {
-      "id": "news_q_government_2026-12-21",
-      "tag": "每日國際新聞/科普語境 (2026-12-21)",
-      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"Its ________ releases documents dating back to the 16th Century it says support the historic claim.\"",
-      "options": [
-        "government",
-        "katherine",
-        "pointless",
-        "subtitle"
-      ],
-      "answer": "government",
-      "explanation": "原句出自國際新聞/科普報導，正確單字為「government」。"
-    },
-    {
-      "id": "news_q_executed_2026-12-21",
-      "tag": "每日國際新聞/科普語境 (2026-12-21)",
-      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"They were ________ alongside six others in what is the country's biggest mass execution in nearly a decade.\"",
-      "options": [
-        "cautious",
-        "exclaim",
-        "executed",
-        "pamphlet"
-      ],
-      "answer": "executed",
-      "explanation": "原句出自國際新聞/科普報導，正確單字為「executed」。"
-    },
-    {
-      "id": "news_q_regulator_2026-12-21",
-      "tag": "每日國際新聞/科普語境 (2026-12-21)",
-      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"The country's gaming ________ says it also features \"unconventional relationships\" unsuitable for children.\"",
-      "options": [
-        "dropout",
-        "regulator",
-        "bridges",
-        "applauding"
-      ],
-      "answer": "regulator",
-      "explanation": "原句出自國際新聞/科普報導，正確單字為「regulator」。"
-    },
-    {
-      "id": "news_q_president_2026-12-21",
-      "tag": "每日國際新聞/科普語境 (2026-12-21)",
-      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"The vice-________ hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.\"",
-      "options": [
-        "president",
-        "accepting",
-        "pasture",
-        "prostitutes"
-      ],
-      "answer": "president",
-      "explanation": "原句出自國際新聞/科普報導，正確單字為「president」。"
-    },
-    {
-      "id": "news_q_organisations_2026-12-21",
-      "tag": "每日國際新聞/科普語境 (2026-12-21)",
-      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"A number of ________ have been impacted by a string of cyber-attacks across the country in recent weeks.\"",
-      "options": [
-        "tripped",
-        "interrupted",
-        "organisations",
-        "subtitle"
-      ],
-      "answer": "organisations",
-      "explanation": "原句出自國際新聞/科普報導，正確單字為「organisations」。"
-    },
-    {
-      "id": "news_q_guardrails_2026-12-21",
-      "tag": "每日國際新聞/科普語境 (2026-12-21)",
-      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"The actor pleaded for AI ________ on Saturday Night Live. On Sunday, a Washington Post-Ipsos poll found that 70% of Americans believe AI could lead to a doomsday event.\"",
-      "options": [
-        "dropout",
-        "guardrails",
-        "contingency",
-        "duchess"
-      ],
-      "answer": "guardrails",
-      "explanation": "原句出自國際新聞/科普報導，正確單字為「guardrails」。"
-    },
-    {
-      "id": "news_q_resolution_2026-12-21",
-      "tag": "每日國際新聞/科普語境 (2026-12-21)",
-      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"Instead of picking a new ________ this new year, challenge yourself to retry a hobby you quit. Sign up for Life Kit's Guide to Trying Again for tips on how to turn your goal into a lasting habit.\"",
-      "options": [
-        "mirrors",
-        "erosion",
-        "definitive",
-        "resolution"
-      ],
-      "answer": "resolution",
-      "explanation": "原句出自國際新聞/科普報導，正確單字為「resolution」。"
-    },
-    {
-      "id": "news_q_approved_2026-12-21",
-      "tag": "每日國際新聞/科普語境 (2026-12-21)",
-      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"The Senate wrapped up work for the year in the early hours of Sunday morning. They ________ a federal overhaul for college sports but did not pass an annual defense bill.\"",
-      "options": [
-        "slightest",
-        "approved",
-        "visualize",
-        "pamphlet"
-      ],
-      "answer": "approved",
-      "explanation": "原句出自國際新聞/科普報導，正確單字為「approved」。"
-    },
-    {
-      "id": "news_q_comments_2026-12-21",
-      "tag": "每日國際新聞/科普語境 (2026-12-21)",
-      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"Leo made the ________ at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.\"",
-      "options": [
-        "sucking",
-        "comments",
-        "accumulate",
-        "valuation"
-      ],
-      "answer": "comments",
-      "explanation": "原句出自國際新聞/科普報導，正確單字為「comments」。"
-    },
-    {
-      "id": "news_q_accounts_2026-12-21",
-      "tag": "每日國際新聞/科普語境 (2026-12-21)",
-      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"Some parents are leaving ________ unclaimed because of the association with President Trump and privacy concerns.\"",
-      "options": [
-        "installed",
-        "oblivious",
-        "believing",
-        "accounts"
-      ],
-      "answer": "accounts",
-      "explanation": "原句出自國際新聞/科普報導，正確單字為「accounts」。"
-    },
-    {
-      "id": "news_q_contribute_2026-12-21",
-      "tag": "每日國際新聞/科普語境 (2026-12-21)",
-      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., ________ to the economy and serve in the military, but have no vote in Congress.\"",
-      "options": [
-        "overflow",
-        "afflict",
-        "eliminated",
-        "contribute"
-      ],
-      "answer": "contribute",
-      "explanation": "原句出自國際新聞/科普報導，正確單字為「contribute」。"
-    },
-    {
-      "id": "news_q_classified_2026-12-21",
-      "tag": "每日國際新聞/科普語境 (2026-12-21)",
-      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using ________ information to profit from bets on a prediction market platform.\"",
-      "options": [
-        "vanished",
-        "experts",
-        "breakthrough",
-        "classified"
-      ],
-      "answer": "classified",
-      "explanation": "原句出自國際新聞/科普報導，正確單字為「classified」。"
-    },
-    {
-      "id": "news_q_stumbled_2026-12-21",
-      "tag": "每日國際新聞/科普語境 (2026-12-21)",
-      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"Astronomers have ________ upon an extraordinarily primitive galaxy containing almost nothing but hydrogen and helium from the Big Bang. The unexpected discovery could unlock the secrets of how the earliest stars formed and reshape our understanding of the young Universe.\"",
-      "options": [
-        "travels",
-        "texting",
-        "stumbled",
-        "crawford"
-      ],
-      "answer": "stumbled",
-      "explanation": "原句出自國際新聞/科普報導，正確單字為「stumbled」。"
-    },
-    {
-      "id": "news_q_endangered_2026-12-21",
-      "tag": "每日國際新聞/科普語境 (2026-12-21)",
-      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"An ________ Australian frog has been hiding a remarkable optical secret: color-shifting skin that shimmers between blue and green. The discovery may explain how frogs use sophisticated tricks of light to enhance their defenses against predators.\"",
-      "options": [
-        "matthews",
-        "tangible",
-        "endangered",
-        "sniffing"
-      ],
-      "answer": "endangered",
-      "explanation": "原句出自國際新聞/科普報導，正確單字為「endangered」。"
-    },
-    {
-      "id": "news_q_intensify_2026-12-21",
-      "tag": "每日國際新聞/科普語境 (2026-12-21)",
-      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"Warming Arctic waters could ________ competition for food between seals and narwhals as the marine ecosystem undergoes dramatic changes. Narwhals may be particularly vulnerable because their highly specialized diet could make it harder for them to adapt.\"",
-      "options": [
-        "remorse",
-        "fertile",
-        "hammond",
-        "intensify"
-      ],
-      "answer": "intensify",
-      "explanation": "原句出自國際新聞/科普報導，正確單字為「intensify」。"
-    },
-    {
-      "id": "core_q_ubiquitous",
-      "tag": "🔥 高頻真題語境 · IELTS 7.5+ Academic",
-      "question": "請選出最適合填入句中空格的高分單字或片語：\n\"Smartphones have become ________ in modern urban life, reshaping interpersonal communication.\"",
-      "options": [
-        "ambiguous",
-        "exacerbate",
-        "ubiquitous",
-        "pragmatic"
-      ],
-      "answer": "ubiquitous",
-      "explanation": "正確答案為「ubiquitous」(無所不在的、十分普遍的)。高分搭配：ubiquitous presence / become ubiquitous。"
-    },
-    {
       "id": "core_q_mitigate",
       "tag": "🔥 高頻真題語境 · IELTS 7.5+ Academic",
       "question": "請選出最適合填入句中空格的高分單字或片語：\n\"Governments must implement stringent policies to ________ the adverse effects of carbon emissions.\"",
@@ -3900,6 +3380,526 @@
         "irrigation",
         "occurring",
         "exhaust"
+      ],
+      "answer": "occurring",
+      "explanation": "原句出自國際新聞/科普報導，正確單字為「occurring」。"
+    },
+    {
+      "id": "dict_q_posters",
+      "tag": "字典真實例句自動出題 · TV Drama High-Freq (美劇口語)",
+      "question": "請根據語境選出最適合填入空格的 Band 7.5+ 詞彙：\n\"He has ________ of his favorite band, sports teams and holiday resorts up.\"",
+      "options": [
+        "drowning",
+        "tracked",
+        "drugged",
+        "posters"
+      ],
+      "answer": "posters",
+      "explanation": "正確答案為「posters」(n. 招贴, 海报( poster的复数形式 ); 印成的大幅画)。\n英英釋義：A picture of a celebrity, an event etc., intended to be attached to a wall."
+    },
+    {
+      "id": "dict_q_mirrors",
+      "tag": "字典真實例句自動出題 · TV Drama High-Freq (美劇口語)",
+      "question": "請根據語境選出最適合填入空格的 Band 7.5+ 詞彙：\n\"Although the content had been deleted from his blog, it was still found on some ________.\"",
+      "options": [
+        "employed",
+        "mirrors",
+        "sentenced",
+        "brochure"
+      ],
+      "answer": "mirrors",
+      "explanation": "正確答案為「mirrors」(n. 反光镜；写实；[罕]模范；镜子（mirror的复数）)。\n英英釋義：A disk, website or other resource that contains replicated data."
+    },
+    {
+      "id": "dict_q_brittle",
+      "tag": "字典真實例句自動出題 · IELTS 7.5+ Academic",
+      "question": "請根據語境選出最適合填入空格的 Band 7.5+ 詞彙：\n\"As a child, my favorite candy was peanut ________.\"",
+      "options": [
+        "surroundings",
+        "needing",
+        "exquisite",
+        "brittle"
+      ],
+      "answer": "brittle",
+      "explanation": "正確答案為「brittle」(a. 易碎的, 脆弱的, 易坏的；[机] 脆的, 脆性的, 易碎的)。\n英英釋義：A confection of caramelized sugar and nuts."
+    },
+    {
+      "id": "dict_q_exquisite",
+      "tag": "字典真實例句自動出題 · IELTS 7.5+ Academic",
+      "question": "請根據語境選出最適合填入空格的 Band 7.5+ 詞彙：\n\"Sourav Ganguly scored an ________ century in his debut Test match.\"",
+      "options": [
+        "troubled",
+        "exquisite",
+        "felicity",
+        "drought"
+      ],
+      "answer": "exquisite",
+      "explanation": "正確答案為「exquisite」(a. 精致的, 细腻的, 敏锐的)。\n英英釋義：Especially fine or pleasing; exceptional."
+    },
+    {
+      "id": "dict_q_audition",
+      "tag": "字典真實例句自動出題 · IELTS 7.5+ Academic",
+      "question": "請根據語境選出最適合填入空格的 Band 7.5+ 詞彙：\n\"I've been to five auditions this week.\"",
+      "options": [
+        "relaxing",
+        "jealous",
+        "audition",
+        "drowning"
+      ],
+      "answer": "audition",
+      "explanation": "正確答案為「audition」(n. 听, 听力, 试听；[计] 审计命令)。\n英英釋義：A performance, by an aspiring performer, to demonstrate suitability or talent."
+    },
+    {
+      "id": "dict_q_audible",
+      "tag": "字典真實例句自動出題 · IELTS 7.5+ Academic",
+      "question": "請根據語境選出最適合填入空格的 Band 7.5+ 詞彙：\n\"The ________ changed the play to a run.\"",
+      "options": [
+        "distorted",
+        "delightful",
+        "audible",
+        "utterly"
+      ],
+      "answer": "audible",
+      "explanation": "正確答案為「audible」(a. 听得见的；[电] 可闻的)。\n英英釋義：The act of or an instance of changing the play at the line of scrimmage by yelling out a new one."
+    },
+    {
+      "id": "dict_q_plaster",
+      "tag": "字典真實例句自動出題 · IELTS 7.5+ Academic",
+      "question": "請根據語境選出最適合填入空格的 Band 7.5+ 詞彙：\n\"The radio station plastered the buses and trains with its advertisement.\"",
+      "options": [
+        "coordinates",
+        "plaster",
+        "imagining",
+        "crowded"
+      ],
+      "answer": "plaster",
+      "explanation": "正確答案為「plaster」(n. 石膏, 灰泥, 安慰(缓解)用品, 膏药；vt. 涂以灰泥, 敷以膏药, 掩饰, 使平服, 彻底击败, 减轻, 粘贴)。\n英英釋義：To hide or cover up, as if with plaster; to cover thickly."
+    },
+    {
+      "id": "news_q_including_2026-12-28",
+      "tag": "每日國際新聞/科普語境 (2026-12-28)",
+      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"Major cities ________ New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.\"",
+      "options": [
+        "configuration",
+        "including",
+        "musicians",
+        "translator"
+      ],
+      "answer": "including",
+      "explanation": "原句出自國際新聞/科普報導，正確單字為「including」。"
+    },
+    {
+      "id": "news_q_saddened_2026-12-28",
+      "tag": "每日國際新聞/科普語境 (2026-12-28)",
+      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"President Rodrigo Paz says he's \"deeply ________\" by the deaths, as temperatures reached 40C.\"",
+      "options": [
+        "fanatic",
+        "saddened",
+        "greeting",
+        "deceived"
+      ],
+      "answer": "saddened",
+      "explanation": "原句出自國際新聞/科普報導，正確單字為「saddened」。"
+    },
+    {
+      "id": "news_q_something_2026-12-28",
+      "tag": "每日國際新聞/科普語境 (2026-12-28)",
+      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"Many UK adults spend more than four hours online a day - should we do ________ else with that time?\"",
+      "options": [
+        "something",
+        "cultivation",
+        "blanche",
+        "mankind"
+      ],
+      "answer": "something",
+      "explanation": "原句出自國際新聞/科普報導，正確單字為「something」。"
+    },
+    {
+      "id": "news_q_northeast_2026-12-28",
+      "tag": "每日國際新聞/科普語境 (2026-12-28)",
+      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"The US ________ was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.\"",
+      "options": [
+        "freezer",
+        "northeast",
+        "greeting",
+        "outskirts"
+      ],
+      "answer": "northeast",
+      "explanation": "原句出自國際新聞/科普報導，正確單字為「northeast」。"
+    },
+    {
+      "id": "news_q_scientist_2026-12-28",
+      "tag": "每日國際新聞/科普語境 (2026-12-28)",
+      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"A Scotland-based ________ is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs.\"",
+      "options": [
+        "attempted",
+        "scientist",
+        "steering",
+        "unreliable"
+      ],
+      "answer": "scientist",
+      "explanation": "原句出自國際新聞/科普報導，正確單字為「scientist」。"
+    },
+    {
+      "id": "news_q_disruption_2026-12-28",
+      "tag": "每日國際新聞/科普語境 (2026-12-28)",
+      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"Alongside travel ________, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.\"",
+      "options": [
+        "disruption",
+        "ungrateful",
+        "frighten",
+        "rainfall"
+      ],
+      "answer": "disruption",
+      "explanation": "原句出自國際新聞/科普報導，正確單字為「disruption」。"
+    },
+    {
+      "id": "news_q_electrocuted_2026-12-28",
+      "tag": "每日國際新聞/科普語境 (2026-12-28)",
+      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"Some of the victims drowned this week, while others were ________ or killed when buildings collapsed, officials say.\"",
+      "options": [
+        "plaster",
+        "electrocuted",
+        "abnormal",
+        "recycled"
+      ],
+      "answer": "electrocuted",
+      "explanation": "原句出自國際新聞/科普報導，正確單字為「electrocuted」。"
+    },
+    {
+      "id": "news_q_spacewalk_2026-12-28",
+      "tag": "每日國際新聞/科普語境 (2026-12-28)",
+      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"The ________ meant to replace a faulty pump on the International Space Station (ISS) was derailed by a \"finicky\" connector, Nasa says.\"",
+      "options": [
+        "crocodile",
+        "allergy",
+        "spacewalk",
+        "foreigners"
+      ],
+      "answer": "spacewalk",
+      "explanation": "原句出自國際新聞/科普報導，正確單字為「spacewalk」。"
+    },
+    {
+      "id": "news_q_astronauts_2026-12-28",
+      "tag": "每日國際新聞/科普語境 (2026-12-28)",
+      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"Two ________ floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.\"",
+      "options": [
+        "troubled",
+        "prelude",
+        "astronauts",
+        "contempt"
+      ],
+      "answer": "astronauts",
+      "explanation": "原句出自國際新聞/科普報導，正確單字為「astronauts」。"
+    },
+    {
+      "id": "news_q_relationship_2026-12-28",
+      "tag": "每日國際新聞/科普語境 (2026-12-28)",
+      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"Donald Trump said the bill will damage the US ________ with China, but that he will still allow it to move forward without his signature.\"",
+      "options": [
+        "bollocks",
+        "relationship",
+        "magazines",
+        "pottery"
+      ],
+      "answer": "relationship",
+      "explanation": "原句出自國際新聞/科普報導，正確單字為「relationship」。"
+    },
+    {
+      "id": "news_q_scrutiny_2026-12-28",
+      "tag": "每日國際新聞/科普語境 (2026-12-28)",
+      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"The firm is under ________ over alleged chip smuggling and an ex-executive's affair with Jensen Huang.\"",
+      "options": [
+        "blessings",
+        "whatsoever",
+        "scrutiny",
+        "magnify"
+      ],
+      "answer": "scrutiny",
+      "explanation": "原句出自國際新聞/科普報導，正確單字為「scrutiny」。"
+    },
+    {
+      "id": "news_q_achieved_2026-12-28",
+      "tag": "每日國際新聞/科普語境 (2026-12-28)",
+      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"Ukraine's leader says the country has ________ its goal of putting its home-made ballistic missiles into operational use before the end of the year.\"",
+      "options": [
+        "brochure",
+        "disrupt",
+        "achieved",
+        "commentary"
+      ],
+      "answer": "achieved",
+      "explanation": "原句出自國際新聞/科普報導，正確單字為「achieved」。"
+    },
+    {
+      "id": "news_q_candidate_2026-12-28",
+      "tag": "每日國際新聞/科普語境 (2026-12-28)",
+      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"Student List ________ Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.\"",
+      "options": [
+        "requests",
+        "candidate",
+        "fulfill",
+        "antique"
+      ],
+      "answer": "candidate",
+      "explanation": "原句出自國際新聞/科普報導，正確單字為「candidate」。"
+    },
+    {
+      "id": "news_q_concertgoers_2026-12-28",
+      "tag": "每日國際新聞/科普語境 (2026-12-28)",
+      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"Far more ________ arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.\"",
+      "options": [
+        "sleeping",
+        "concertgoers",
+        "subjective",
+        "dreadful"
+      ],
+      "answer": "concertgoers",
+      "explanation": "原句出自國際新聞/科普報導，正確單字為「concertgoers」。"
+    },
+    {
+      "id": "news_q_significant_2026-12-28",
+      "tag": "每日國際新聞/科普語境 (2026-12-28)",
+      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"It marks the most ________ Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.\"",
+      "options": [
+        "dispatch",
+        "comedian",
+        "significant",
+        "reptile"
+      ],
+      "answer": "significant",
+      "explanation": "原句出自國際新聞/科普報導，正確單字為「significant」。"
+    },
+    {
+      "id": "news_q_precipitation_2026-12-28",
+      "tag": "每日國際新聞/科普語境 (2026-12-28)",
+      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier ________.\"",
+      "options": [
+        "follows",
+        "portable",
+        "precipitation",
+        "magazines"
+      ],
+      "answer": "precipitation",
+      "explanation": "原句出自國際新聞/科普報導，正確單字為「precipitation」。"
+    },
+    {
+      "id": "news_q_ambassador_2026-12-28",
+      "tag": "每日國際新聞/科普語境 (2026-12-28)",
+      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"UN ________ Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.\"",
+      "options": [
+        "flowing",
+        "ambassador",
+        "revision",
+        "unfinished"
+      ],
+      "answer": "ambassador",
+      "explanation": "原句出自國際新聞/科普報導，正確單字為「ambassador」。"
+    },
+    {
+      "id": "news_q_difficulties_2026-12-28",
+      "tag": "每日國際新聞/科普語境 (2026-12-28)",
+      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"The closure of the famous store, which opened in 1856, follows years of ________ and recent failed takeover bids.\"",
+      "options": [
+        "drowned",
+        "difficulties",
+        "launched",
+        "surviving"
+      ],
+      "answer": "difficulties",
+      "explanation": "原句出自國際新聞/科普報導，正確單字為「difficulties」。"
+    },
+    {
+      "id": "news_q_recorded_2026-12-28",
+      "tag": "每日國際新聞/科普語境 (2026-12-28)",
+      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"On Sunday, Congo's Health Ministry said 14,001 cases have been ________ since the outbreak was declared in May, including 7,066 deaths.\"",
+      "options": [
+        "rosemary",
+        "recorded",
+        "emotionally",
+        "geology"
+      ],
+      "answer": "recorded",
+      "explanation": "原句出自國際新聞/科普報導，正確單字為「recorded」。"
+    },
+    {
+      "id": "news_q_military_2026-12-28",
+      "tag": "每日國際新聞/科普語境 (2026-12-28)",
+      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"The Israeli ________ hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months.\"",
+      "options": [
+        "flowing",
+        "blanche",
+        "military",
+        "psychiatric"
+      ],
+      "answer": "military",
+      "explanation": "原句出自國際新聞/科普報導，正確單字為「military」。"
+    },
+    {
+      "id": "news_q_problems_2026-12-28",
+      "tag": "每日國際新聞/科普語境 (2026-12-28)",
+      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"Dementia causes memory ________, but can also include psychiatric symptoms that endanger the patient or others. Healthcare systems aren't prepared to treat these complex, aging patients.\"",
+      "options": [
+        "sounding",
+        "statements",
+        "problems",
+        "located"
+      ],
+      "answer": "problems",
+      "explanation": "原句出自國際新聞/科普報導，正確單字為「problems」。"
+    },
+    {
+      "id": "news_q_essentials_2026-12-28",
+      "tag": "每日國際新聞/科普語境 (2026-12-28)",
+      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"Over the course of a week, we'll send you the ________ of gaining muscle and strength, based on the latest research and interviews with some of the leading experts in the world. Sign up here.\"",
+      "options": [
+        "vigilant",
+        "essentials",
+        "backing",
+        "plaster"
+      ],
+      "answer": "essentials",
+      "explanation": "原句出自國際新聞/科普報導，正確單字為「essentials」。"
+    },
+    {
+      "id": "news_q_outbreak_2026-12-28",
+      "tag": "每日國際新聞/科普語境 (2026-12-28)",
+      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"It was a tough year for global health: the Ebola ________, the measles resurgence, the impact of the foreign aid upheaval. But there was good news, too. We hope our quiz offers a measure of optimism.\"",
+      "options": [
+        "outbreak",
+        "atlanta",
+        "mundane",
+        "guaranteed"
+      ],
+      "answer": "outbreak",
+      "explanation": "原句出自國際新聞/科普報導，正確單字為「outbreak」。"
+    },
+    {
+      "id": "news_q_copyright_2026-12-28",
+      "tag": "每日國際新聞/科普語境 (2026-12-28)",
+      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"Some ________ insiders worry that the change might politicize the usually even-handed office, during a time when there are a number of legal questions and cases involving copyright and AI.\"",
+      "options": [
+        "dinosaurs",
+        "allergy",
+        "copyright",
+        "secretly"
+      ],
+      "answer": "copyright",
+      "explanation": "原句出自國際新聞/科普報導，正確單字為「copyright」。"
+    },
+    {
+      "id": "news_q_presidential_2026-12-28",
+      "tag": "每日國際新聞/科普語境 (2026-12-28)",
+      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"The ________ vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his party's rule.\"",
+      "options": [
+        "terrify",
+        "presidential",
+        "wholesale",
+        "carpenter"
+      ],
+      "answer": "presidential",
+      "explanation": "原句出自國際新聞/科普報導，正確單字為「presidential」。"
+    },
+    {
+      "id": "news_q_demonstrations_2026-12-28",
+      "tag": "每日國際新聞/科普語境 (2026-12-28)",
+      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"The ________ against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat\"",
+      "options": [
+        "demonstrations",
+        "employed",
+        "validity",
+        "pilgrim"
+      ],
+      "answer": "demonstrations",
+      "explanation": "原句出自國際新聞/科普報導，正確單字為「demonstrations」。"
+    },
+    {
+      "id": "news_q_powerful_2026-12-28",
+      "tag": "每日國際新聞/科普語境 (2026-12-28)",
+      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"A ________ nor'easter will \"explosively intensify,\" bringing heavy rain and inland snow to parts of the Mid-Atlantic and the Northeast regions, according to the National Weather Service.\"",
+      "options": [
+        "analogy",
+        "nostalgia",
+        "powerful",
+        "triangle"
+      ],
+      "answer": "powerful",
+      "explanation": "原句出自國際新聞/科普報導，正確單字為「powerful」。"
+    },
+    {
+      "id": "news_q_conversation_2026-12-28",
+      "tag": "每日國際新聞/科普語境 (2026-12-28)",
+      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"A five-minute ________ with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.\"",
+      "options": [
+        "musicians",
+        "psychiatric",
+        "conversation",
+        "commentary"
+      ],
+      "answer": "conversation",
+      "explanation": "原句出自國際新聞/科普報導，正確單字為「conversation」。"
+    },
+    {
+      "id": "news_q_analyzing_2026-12-28",
+      "tag": "每日國際新聞/科普語境 (2026-12-28)",
+      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"Scientists ________ Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon’s ancient atmosphere or preserve chemical traces of the planetary collision that created it.\"",
+      "options": [
+        "condoms",
+        "quitting",
+        "injection",
+        "analyzing"
+      ],
+      "answer": "analyzing",
+      "explanation": "原句出自國際新聞/科普報導，正確單字為「analyzing」。"
+    },
+    {
+      "id": "news_q_repeatedly_2026-12-28",
+      "tag": "每日國際新聞/科普語境 (2026-12-28)",
+      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"Two baboons ________ gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of animal curiosity.\"",
+      "options": [
+        "ungrateful",
+        "located",
+        "heighten",
+        "repeatedly"
+      ],
+      "answer": "repeatedly",
+      "explanation": "原句出自國際新聞/科普報導，正確單字為「repeatedly」。"
+    },
+    {
+      "id": "news_q_millions_2026-12-28",
+      "tag": "每日國際新聞/科普語境 (2026-12-28)",
+      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"A simple swap for regular table salt could help ________ of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S. adults by 2020, despite its potential cardiovascular benefits.\"",
+      "options": [
+        "shitting",
+        "screamed",
+        "quitting",
+        "millions"
+      ],
+      "answer": "millions",
+      "explanation": "原句出自國際新聞/科普報導，正確單字為「millions」。"
+    },
+    {
+      "id": "news_q_unlocked_2026-12-28",
+      "tag": "每日國際新聞/科普語境 (2026-12-28)",
+      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"Scientists have ________ a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.\"",
+      "options": [
+        "backing",
+        "unlocked",
+        "requests",
+        "slaughter"
+      ],
+      "answer": "unlocked",
+      "explanation": "原句出自國際新聞/科普報導，正確單字為「unlocked」。"
+    },
+    {
+      "id": "news_q_occurring_2026-12-28",
+      "tag": "每日國際新聞/科普語境 (2026-12-28)",
+      "question": "請選出最適合填入國際報導語境空格的高階單字：\n\"Naturally ________ compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.\"",
+      "options": [
+        "magnify",
+        "blessings",
+        "occurring",
+        "installed"
       ],
       "answer": "occurring",
       "explanation": "原句出自國際新聞/科普報導，正確單字為「occurring」。"
